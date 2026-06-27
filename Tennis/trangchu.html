@@ -1,0 +1,587 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+</head>
+<link href="styles/css.css" type="text/css" rel="stylesheet" />
+<script src="scripts/taitrang.js"></script>
+<body>
+	<div class="khungchinh">
+<div class="gioithieu">
+    <div class="chu">
+        <h1>Sport<span class="chu2">DatDo</span></h1>
+    </div>
+    <div class="menu-btn" onclick="toggleMenu()">
+        &#9776;
+    </div>
+    <div class="menu" id="menu">
+        <div class="menu-logo">
+            Sport<span>DatDo</span>
+        </div>
+        <a href="trangchu.html">Trang chủ</a>
+        <a href="../Trangcon/bongda/SportDatDoBongDa.html">Bóng đá</a>
+        <a href="../Trangcon/Bongro/SportDatDoBongRo.html">Bóng rổ</a>
+        <a href="../Trangcon/tennis/SuportDatDoTennis.html">Tennis</a>
+        <a href="../Trangcon/Bongban/SportDatDoBongBan.html">Bóng bàn</a>
+        <a href="../Trangcon/pickleball/SportDatDoPickleball.html">Pickleball</a>
+        <a href="../Trangcon/caulong/SportDatDoCauLong.html">Cầu lông</a>
+    </div>
+    
+    <div class="overlay" id="overlay" onclick="toggleMenu()"></div>
+    
+    <div class="menungang">
+        <ul>
+            <li><a href="trangchu.html">Trang chủ</a></li>
+            <li><a href="../Trangcon/bongda/SportDatDoBongDa.html">Bóng đá</a></li>
+            <li><a href="../Trangcon/Bongro/SportDatDoBongRo.html">Bóng rổ</a></li>
+            <li><a href="../Trangcon/tennis/SuportDatDoTennis.html">Tennis</a></li>
+            <li><a href="../Trangcon/Bongban/SportDatDoBongBan.html">Bóng bàn</a></li>
+            <li><a href="../Trangcon/pickleball/SportDatDoPickleball.html">Pickleball</a></li>
+            <li><a href="../Trangcon/caulong/SportDatDoCauLong.html">Cầu lông</a></li>
+        </ul>
+    </div>
+
+    <div class="user-account">
+        <div class="avatar-circle" id="user-avatar" onclick="toggleUserMenu()">
+            <span id="avatar-icon">👤</span>
+        </div>
+        <div class="user-dropdown" id="user-dropdown">
+            </div>
+    </div>
+</div>
+		<div class="anhpanner">
+			<img src="image/Gemini_Generated_Image_myk5wimyk5wimyk5.png">
+		</div>
+<div class="khungsanpham">
+<div class="menusp">
+
+    <button onclick="filterProducts('all')">
+        CÁC SẢN PHẨM
+    </button>
+     <button onclick="filterProducts('spbc')">
+        SẢN PHẨM BÁN CHẠY
+    </button>
+    <button onclick="filterProducts('spm')">
+   SẢN PHẨM MỚI
+</button>
+</div>
+
+<div class="container">
+
+<div class="products" id="products">
+     <div class="product all" onclick="showInfo(this)"
+data-name="Giày tennis/pickleball adidas Barricade"
+data-price="4.500.000 VND"
+data-size="39 - 45"
+data-info="Adidas Barricade là dòng giày nổi tiếng với độ bền và khả năng bảo vệ bàn chân vượt trội. Đây là lựa chọn phù hợp cho những trận đấu cường độ cao.">
+        <img src="image/Pickleball/giay/upload_7dc67ecc76dd4bf5817056386f559c3f.jpg">
+        <h4>Giày tennis/pickleball adidas Barricade</h4>
+         <h3>4.500.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product all" onclick="showInfo(this)"
+data-name="BÓNG BUTTERFLY 3 STAR R40+ LONDON"
+data-price="120.000 VND"
+data-info="Phiên bản đặc biệt Butterfly London 2026 với chất lượng đạt chuẩn quốc tế. Bóng có độ tròn cao, độ nảy đều và cảm giác đánh tốt.">
+        <img src="image/BongBan/BongBan/BongBanLONDON.JPG">
+        <h4>BÓNG BUTTERFLY 3 STAR R40+ LONDON</h4>
+         <h3>120.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product all" onclick="showInfo(this)"
+data-name="Vợt Tennis Wilson BLADE 98 16x19 V10 305gram"
+data-price="7.000.000 VND"
+data-info="Biểu tượng của sự kiểm soát và cảm giác bóng đỉnh cao. Thiết kế mật độ dây 16x19 vừa giúp kiểm soát hướng bóng chính xác, vừa hỗ trợ lực và tạo xoáy tốt. Trọng lượng 305g đòi hỏi người chơi có lực tay tốt và kỹ thuật bài bản.">
+        <img src="image/Tennis/vot/blade_305_1_71b58b3a318e439fb0162543cc20faf8_master.jpg">
+        <h4>Vợt Tennis Wilson BLADE 98 16x19 V10 305gram</h4>
+         <h3>7.000.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua"> MUA NGAY</a>
+	</div>
+	<div class="product all" onclick="showInfo(this)"
+data-name="Vợt Tennis YONEX VCORE 100 Gen 8 2026 - 300gram Made in Japan"
+data-price="7.599.000 VND"
+data-info="Bản nâng cấp mới nhất chuyên về lối chơi giao bóng - tấn công và giật xoáy sâu. Mặt vợt công nghệ Isometric mở rộng vùng điểm ngọt (sweetspot), giúp những cú đánh lệch tâm vẫn giữ được lực và quỹ đạo chuẩn xác.">
+        <img src="image/Tennis/vot/vcore_100_6_9342aa3b35444c18bd6ce276989bf073_master.jpg">
+        <h4>Vợt Tennis YONEX VCORE 100 Gen 8 2026 - 300gram Made in Japan</h4>
+         <h3>7.599.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product spbc" onclick="showInfo(this)"
+data-name="BÓNG BUTTERFLY 3 STAR R40+ (3 QUẢ)"
+data-price="110.000 VND"
+data-info=" Bóng Butterfly 3 Star R40+ đạt tiêu chuẩn thi đấu, độ nảy ổn định và độ bền cao. Phù hợp cho tập luyện và thi đấu chuyên nghiệp.">
+        <img src="image/BongBan/BongBan/balls_r40__01_2-500x500.png">
+        <h4>BÓNG BUTTERFLY 3 STAR R40+ (3 QUẢ)</h4>
+         <h3>110.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product all" onclick="showInfo(this)"
+data-name="Vợt Tennis Wilson RF 01 98inch 300gram"
+data-price="5.500.000 VND"
+data-info="Kiệt tác vợt tennis được thiết kế trực tiếp dựa trên các thông số và sở thích của Roger Federer. Khung vợt tinh xảo, linh hoạt, cung cấp khả năng tấn công chuẩn xác tuyệt đối cho những tay vợt có lối đánh hào hoa, kỹ thuật cao.">
+        <img src="image/Tennis/vot/wr151411u_1_79b2840c50f7451abb4b3e6895f5ee61_master.jpg">
+        <h4>Vợt Tennis Wilson RF 01 98inch 300gram</h4>
+         <h3>5.500.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product all" onclick="showInfo(this)"
+data-name="Giày tennis/pickleball adidas Defiant Speed 2"
+data-price="3.500.000 VND"
+data-size="39 - 45"
+data-info="Defiant Speed 2 được thiết kế dành cho người chơi yêu thích tốc độ và sự linh hoạt. Trọng lượng nhẹ giúp tăng khả năng bứt tốc và đổi hướng nhanh trên sân.">
+        <img src="image/Pickleball/giay/upload_035f71ce52d04d26be6629aa3ab7b8b5.jpg">
+        <h4>Giày tennis/pickleball adidas Defiant Speed 2</h4>
+         <h3>3.500.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product all" onclick="showInfo(this)"
+data-name="Giày tennis/pickleball adidas Defiant Speed 2"
+data-price="2.400.000 VND"
+data-size="39 - 45"
+data-info="Courtquick Padel mang đến sự cân bằng giữa tốc độ và kiểm soát. Thiết kế chuyên dụng giúp người chơi xử lý các pha bóng nhanh một cách hiệu quả.">
+        <img src="image/Pickleball/giay/upload_ac1f31aee1cc48df82a573c56dfd3e8e.jpg">
+        <h4>Giày tennis/pickleball adidas Defiant Speed 2</h4>
+         <h3>2.400.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product spbc" onclick="showInfo(this)"
+data-name="QUẢ BÓNG ĐÁ ZOCKER SIZE 5"
+data-price="350.000 VND"
+data-size="5"
+data-info="Bóng đá Zocker phù hợp luyện tập và thi đấu.">
+        <img src="image/BongDa/Bong/0023074_qua-bong-da-zocker-size-5-denver-zk5-d2305.jpeg">
+        <h4>QUẢ BÓNG ĐÁ ZOCKER SIZE 5</h4>
+         <h3>350.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product spbc" onclick="showInfo(this)"
+data-name="Vợt Bóng Bàn 729 Very 4 Sao"
+data-price="420.000 VND"
+data-info=" Vợt bóng bàn 729 Very 4 Sao phù hợp cho người mới chơi và người chơi phong trào. Vợt có độ bám bóng tốt, kiểm soát ổn định và hỗ trợ các kỹ thuật tấn công cơ bản.">
+        <img src="image/BongBan/VotBongBan/4sao.jpg">
+        <h4>Vợt Bóng Bàn 729 Very 4 Sao</h4>
+         <h3>420.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product all" onclick="showInfo(this)"
+data-name="Giày đá bóng cỏ nhân tạo Zocker Winner Energy Gen II"
+data-price="699.000 VND"
+data-size="39 - 45"
+data-info="Lấy cảm hứng từ bầu không khí sôi động hướng tới World Cup 2026, Zocker Winner Energy Gen II được tạo ra dành cho những cầu thủ luôn thi đấu với tinh thần chiến thắng. Không chỉ dừng lại ở một đôi giày bóng đá thông thường, phiên bản thế hệ mới này là người bạn đồng hành tin cậy, giúp người chơi phong trào tự tin bùng nổ và máu lửa hơn trong từng pha bóng.">
+        <img src="image/BongDa/Giaynhantao/avatar__3_of_5__6be398448f424269ad342f72ddb1254c_large.jpg">
+        <h4>Giày đá bóng cỏ nhân tạo Zocker Winner Energy Gen II</h4>
+         <h3>699.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product all" onclick="showInfo(this)"
+data-name="Wilson Intrigue 2 Ball Can Tennis Ball Pink Set 12 Bóng Tennis (6 lon)"
+data-price="1.250.000 VND"
+data-info="Dòng bóng tennis thiết kế đặc biệt với sắc hồng thời trang, tối ưu độ nảy êm và nhẹ hơn một chút so với bóng tiêu chuẩn. Đây là lựa chọn hoàn hảo cho các giải đấu nữ, người chơi phong trào hoặc tập luyện giải trí.">
+        <img src="image/Tennis/bong/-2-ball-can-tennis-ball-pink-set-12-bong-tennis-6-lon-wr8215801001__1__a13ec999a2a642c39826d06ae74ec8c2.png">
+        <h4>Wilson Intrigue 2 Ball Can Tennis Ball Pink Set 12 Bóng Tennis (6 lon)</h4>
+         <h3>1.250.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product all" onclick="showInfo(this)"
+data-name="Bóng Tennis Wilson 12 Trái X Roger Federer RF Legacy All Court Tennisballs"
+data-price="750.000 VND"
+data-info="Dòng bóng tennis mang tính biểu tượng được phát triển dưới sự giám sát của huyền thoại Roger Federer. Bóng sử dụng lớp nỉ thượng hạng, cho cảm giác chạm vợt vô cùng tinh tế, độ chính xác cao và độ bền nỉ vượt trội.">
+        <img src="image/Tennis/bong/-12-trai-x-roger-federer-rf-legacy-all-court-tennisballs-wrt11990m__1__a371b6c011d04ccd872427ecf7c8b18d_1024x1024.png">
+        <h4>Bóng Tennis Wilson 12 Trái X Roger Federer RF Legacy All Court Tennisballs</h4>
+         <h3>750.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product spbc" onclick="showInfo(this)"
+data-name="Giày đá bóng cỏ nhân tạo Zocker Winner Energy Gen II"
+data-price="699.000 VND"
+data-size="39 - 45"
+data-info="Lấy cảm hứng từ bầu không khí sôi động hướng tới World Cup 2026, Zocker Winner Energy Gen II được tạo ra dành cho những cầu thủ luôn thi đấu với tinh thần chiến thắng. Không chỉ dừng lại ở một đôi giày bóng đá thông thường, phiên bản thế hệ mới này là người bạn đồng hành tin cậy, giúp người chơi phong trào tự tin bùng nổ và máu lửa hơn trong từng pha bóng.">
+        <img src="image/BongDa/Giaynhantao/avatar__2_of_5__4ee9afb48a3c4fe89119a129a6bf89cd_large.jpg">
+        <h4>Giày đá bóng cỏ nhân tạo Zocker Winner Energy Gen II</h4>
+         <h3>699.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product all" onclick="showInfo(this)"
+data-name="STIGA CYBERSHAPE CARBO"
+data-price="5.500.000 VND"
+data-info="Cốt vợt STIGA Cybershape Carbon với thiết kế độc đáo giúp mở rộng điểm ngọt và tăng hiệu suất thi đấu.">
+        <img src="image/BongBan/VotBongBan/stiga-luc-giac-4-500x500.jpg">
+        <h4>STIGA CYBERSHAPE CARBO</h4>
+         <h3>5.500.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product spm" onclick="showInfo(this)"
+data-name="Giày Cầu Lông Hundred Razor Chính Hãng"
+data-price="2.700.000 VND"
+data-size="39 - 45"
+data-info="Sự lựa chọn quốc dân mang lại hiệu năng vượt trội trong tầm giá. Giày sở hữu công nghệ Wingwall ở bên hông tăng độ vững chãi khi di chuyển ngang, phù hợp cho người chơi phong trào cần sự bền bỉ và êm ái.">
+        <img src="image/Tennis/1043a024_400_2_de715f2dfbea43819ba7f1bab04961a3_master.jpg">
+        <h4>Giày Cầu Lông Hundred Razor Chính Hãng</h4>
+         <h3>2.700.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product spbc" onclick="showInfo(this)"
+data-name=" Nexy Dexter"
+data-price="1.500.000 VND"
+data-info="Cốt vợt Nexy Dexter có thiết kế đẹp mắt, kiểm soát bóng tốt và hỗ trợ các kỹ thuật topspin hiện đại.">
+        <img src="image/BongBan/VotBongBan/dexter-500x500.jpg">
+        <h4> Nexy Dexter</h4>
+         <h3>1.500.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product all" onclick="showInfo(this)"
+data-name="GIÀY ĐÁ BÓNG CỎ TỰ NHIÊN MIZUNO ALPHA III MADE IN JAPAN FG"
+data-price="4.850.000 VND"
+data-size="39 - 45"
+data-info="Mizuno Alpha III Elite là dòng giày cao cấp với trọng lượng nhẹ, tốc độ cao và khả năng phản hồi tốt.">
+        <img src="image/BongDa/Giaytunhien/anh_sp_add_web_4-02-02-01-01-01-01-01-02-02-02-02-02-02-001-01-2_a5f3e0416a524794b996c47156b09953_large.jpg">
+        <h4>GIÀY ĐÁ BÓNG CỎ TỰ NHIÊN MIZUNO ALPHA III MADE IN JAPAN FG</h4>
+         <h3>4.850.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product all" onclick="showInfo(this)"
+data-name="Giày Tennis.Pickleball.PADEL Asics GEL-RESOLUTION X GREY BLUE"
+data-price="3.000.000 VND"
+data-size="39 - 45"
+data-info="Phiên bản phối màu xám xanh cá tính của dòng Gel-Resolution X. Giữ nguyên bộ đế cao dầy dặn, đệm Gel giảm chấn siêu">
+        <img src="image/Tennis/1041a481_402_1_c4b8fcd52cbb4542bba32f0740b9fcb6_master.jpg">
+        <h4>Giày Tennis.Pickleball.PADEL Asics GEL-RESOLUTION X GREY BLUE</h4>
+         <h3>3.000.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product spbc" onclick="showInfo(this)"
+data-name="Bóng Pickleball Kamito X-Force"
+data-price="100.000 VND"
+data-info="Được phát triển theo tiêu chuẩn quốc tế, bóng pickleball Kamito X-Force mang đến hiệu suất ổn định, độ nảy chuẩn xác và cảm giác kiểm soát tối đa trong từng pha bóng – dù là người chơi phong trào hay chuyên nghiệp.">
+        <img src="image/Pickleball/bong/20260121_ir1Uqvi882.jpeg">
+        <h4>Bóng Pickleball Kamito X-Force</h4>
+         <h3>100.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product spm" onclick="showInfo(this)"
+data-name="Quả bóng Pickleball Joola Heleus"
+data-price="350.000 VND"
+data-info="Quả bóng Pickleball Joola Heleus là lựa chọn hàng đầu cho người chơi chuyên nghiệp và phong trào, với thiết kế đạt chuẩn thi đấu quốc tế. Hộp 4 quả bóng giúp bạn dễ dàng mang theo và thay thế trong quá trình luyện tập hoặc thi đấu. Joola Heleus nổi bật nhờ độ bền vượt trội, đường bay ổn định và cảm giác đánh chân thực, đáp ứng tốt mọi nhu cầu từ sân trong nhà đến ngoài trời.">
+        <img src="image/Pickleball/bong/joola-heleus-pack4.jpg">
+        <h4>Quả bóng Pickleball Joola Heleus</h4>
+         <h3>350.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product all" onclick="showInfo(this)"
+data-name="HINOKI SPEED 90"
+data-price="6.500.000 VND"
+data-info=" Cốt vợt Hinoki Speed 90 sử dụng gỗ Hinoki cao cấp, mang lại cảm giác bóng mềm mại cùng tốc độ cực cao cho lối chơi tấn công.">
+        <img src="image/BongBan/VotBongBan/speed90-500x500.gif">
+        <h4>HINOKI SPEED 90</h4>
+         <h3>6.500.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product all" onclick="showInfo(this)"
+data-name="Giày đá bóng cỏ tự nhiên Mizuno Monarcida Neo III PRO FG"
+data-price="2.800.000 VND"
+data-size="39 - 45"
+data-info="Nằm trong phân khúc cao cấp, Mizuno Monarcida Neo III Pro FG là sự lựa chọn tối ưu cho những cầu thủ tìm kiếm một đôi giày hiệu suất cao với mức giá hợp lý,Sản phẩm thừa hưởng nhiều nền tảng công nghệ cốt lõi từ dòng Morelia Neo IV cao cấp, mang lại sự linh hoạt vượt trội, khả năng khóa chân chắc chắn và trọng lượng siêu nhẹ ấn tượng.">
+        <img src="image/BongDa/Giaytunhien/anh_sp_p1ga262200_f7a1fe2c0e98472da8a37d4bf8785fc8_large.jpg">
+        <h4>Giày đá bóng cỏ tự nhiên Mizuno Monarcida Neo III PRO FG</h4>
+         <h3>2.800.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product spbc" onclick="showInfo(this)"
+data-name="Vợt POWER W800 Wika"
+data-price="649.000 VND"
+data-info="Vợt cầu lông phổ thông, trọng lượng nhẹ, phù hợp người mới chơi.">
+        <img src="image/CauLong/vot/vot-cau-long-wika-power-w800-den-do-2.jpg">
+        <h4>Vợt POWER W800 Wika</h4>
+         <h3>649.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product spbc" onclick="showInfo(this)"
+data-name="BÓ GỐI GOODFIT ĐÀN HỒI"
+data-price="115.000 VND"
+data-info="Bó gối GoodFit hỗ trợ bảo vệ đầu gối.">
+        <img src="image/BongDa/Phukien/20230214_emaRa3zNwR6p1hdh.jpeg">
+        <h4>BÓ GỐI GOODFIT ĐÀN HỒI</h4>
+         <h3>115.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product spm" onclick="showInfo(this)"
+data-name="Giày Tennis Pickleball Adidas COURTJAM CONTROL 3 Black Core"
+data-price="1.885.000 VND"
+data-size="39 - 45"
+data-info="Mẫu giày đa năng từ Adidas phục vụ tốt cho cả tennis và pickleball. Hệ thống Torsion System giúp kiểm soát vặn xoắn lòng bàn chân, kết hợp đế ngoài Adiwear siêu bền chống mài mòn tốt trên bề mặt sân nhám.">
+        <img src="image/Tennis/ki0798_7_64cefd61d0c34018ae4716526b84bf4d_master.jpg">
+        <h4>Giày Tennis Pickleball Adidas COURTJAM CONTROL 3 Black Core</h4>
+         <h3>1.885.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product all" onclick="showInfo(this)"
+data-name="Quả bóng Pickleball Amasport X-Ace 40"
+data-price="40.000 VND"
+data-info="Quả bóng Pickleball Amasport X-Ace 40 là sản phẩm cao cấp, được thiết kế để mang lại hiệu suất tối ưu trong cả luyện tập lẫn thi đấu. Với cấu trúc đặc biệt, Amasport X-Ace 40 đảm bảo độ bền vượt trội, đường bay ổn định và cảm giác chơi hoàn hảo. Đây là sự lựa chọn lý tưởng cho những người đam mê Pickleball ở mọi cấp độ.">
+        <img src="image/Pickleball/bong/20260122_tX4HtG53s9.jpeg">
+        <h4>Quả bóng Pickleball Amasport X-Ace 40</h4>
+         <h3>40.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product spm" onclick="showInfo(this)"
+data-name="Bóng Da Size 7 Anta X Kyrie Irving KAI Macaron"
+data-price="1.090.000 VND"
+data-size="7"
+data-info="Bóng rổ Anta KAI thiết kế nổi bật với chất liệu cao cấp, độ bám tốt và phù hợp cho thi đấu ngoài trời.">
+        <img src="image/BongRo/images(bongro)/KAI Macaron.JPG">
+        <h4>Bóng Da Size 7 Anta X Kyrie Irving KAI Macaron</h4>
+         <h3>1.090.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product all" onclick="showInfo(this)"
+data-name="Quả Bóng rổ BOSTON CELTICS"
+data-price="390.000 VND"
+data-size="7"
+data-info="Phiên bản bóng Boston Celtics dành cho fan NBA với thiết kế nổi bật và chất lượng ổn định.">
+        <img src="image/BongRo/images(bongro)/BOSTON.JPG">
+        <h4>Quả Bóng rổ BOSTON CELTICS</h4>
+         <h3>390.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product all" onclick="showInfo(this)"
+data-name="Vợt Cầu Lông Yonex Astrox 100ZZ New 2021 Chính Hãng"
+data-price="5.500.000 VND"
+data-info="Vợt cao cấp thiên công, thân cứng, dành cho người chơi trình độ khá trở lên.">
+        <img src="image/CauLong/vot/xbyax100z-2_ba671a4696cd4347a44dfa5d0178b942_002218d6cdfa47f6ba7a6d9c583f0c14_grande.jpg">
+        <h4>Vợt Cầu Lông Yonex Astrox 100ZZ New 2021 Chính Hãng</h4>
+         <h3>5.500.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product all" onclick="showInfo(this)"
+data-name="Quả bóng đá Nike Football Academy T90"
+data-price="1.000.000 VND"
+data-size="5"
+data-info="Huyền thoại Total90 đã chính thức trở lại. Phiên bản hồi sinh từ những năm đầu thập niên 2000 này là sự kết hợp hoàn hảo giữa những đường nét di sản của dòng Total90 và công nghệ OmniSculpt hiện đại. Sản phẩm được thiết kế để mang lại quỹ đạo bay chuẩn xác hơn và cảm giác bóng chân thực trong từng pha chạm.">
+        <img src="image/BongDa/Bong/anh_sp_add_web_ball-05_c452958442a1480680e2331cd67c0527_1024x1024.png">
+        <h4>Quả bóng đá Nike Football Academy T90</h4>
+         <h3>1.000.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product all" onclick="showInfo(this)"
+data-name="Bóng Xiom 40+ 3 Sao ABS Sensa (Hộp 6 quả)"
+data-price="130.000 VND"
+data-info="Bóng Xiom Sensa 3 sao có độ chính xác cao, phù hợp cho người chơi cần cảm giác bóng tốt và ổn định.">
+        <img src="image/BongBan/BongBan/Qua-bong-ban-thi-dau-Xiom-Sensa-40-1-500x500.jpg">
+        <h4>Bóng Xiom 40+ 3 Sao ABS Sensa (Hộp 6 quả)</h4>
+         <h3>130.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product spbc" onclick="showInfo(this)"
+data-name="Quả Bóng Rổ Chính Thức Pro 3.0"
+data-price="200.000 VND"
+data-size="7"
+data-info="Bóng rổ Pro 3.0 có độ nảy chuẩn, bề mặt chống trơn và phù hợp cho luyện tập chuyên nghiệp.">
+        <img src="image/BongRo/images(bongro)/4973_1765629319_thumb2.jpg">
+        <h4>Quả Bóng Rổ Chính Thức Pro <3 class="0"></3></h4>
+         <h3>200.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product spm" onclick="showInfo(this)"
+data-name="Bóng rổ Spalding NBA NEON Size 7"
+data-price="650.000 VND"
+data-size="7"
+data-info="Bóng rổ Spalding NEON Highlight nổi bật với phối màu cá tính, độ bền cao và thích hợp chơi ngoài trời.">
+        <img src="image/BongRo/images(bongro)/bong-ro-spalding-nba-neon-highlight-outdoor-size-7-83-199-3.jpg">
+        <h4>Bóng rổ Spalding NBA NEON Size 7</h4>
+         <h3>650.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product spbc" onclick="showInfo(this)"
+data-name="Bảo Vệ Cổ Chân Aolike"
+data-price="160.000 VND"
+data-info="Giúp cố định và hỗ trợ cổ chân, giảm nguy cơ lật cổ chân khi vận động. Chất liệu đàn hồi cao, thoáng khí, tạo cảm giác thoải mái khi sử dụng trong thời gian dài.">
+        <img src="image/BongRo/phukien/bao-ve-co-chan-aolike-al7130__1__6fea671408894484b70e2116677e2d33_1024x1024.png">
+        <h4>Bảo Vệ Cổ Chân Aolike</h4>
+         <h3>160.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product spm" onclick="showInfo(this)"
+data-name="Giày Cầu Lông Kawasaki K3338 Chính Hãng"
+data-price="1.140.000 VND"
+data-size="39 - 45"
+data-info="Yonex Hyperboom được thiết kế cân bằng giữa trọng lượng siêu nhẹ và hiệu năng vượt trội. Qua đó giúp người chơi tận hưởng được sự linh hoạt và bứt tốc của các dòng giày tốc độ nhưng vẫn được bảo vệ bởi hệ thống khung xương chống xoắn và đệm khí thế hệ mới.">
+        <img src="image/CauLong/giay/giay-cau-long-kawasaki-3338-den-chinh-hang_1735074127_0f86c4e13860476c93a899ad99dea52f_grande.png">
+        <h4>Giày Cầu Lông Kawasaki K3338 Chính Hãng</h4>
+         <h3>1.140.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product all" onclick="showInfo(this)"
+data-name="Double Fish V40+ 3 Stars (CHENGDU World)"
+data-price="200.000 VND"
+data-info="Bộ bóng Double Fish V40+ 3 sao đạt tiêu chuẩn thi đấu, độ bền cao và cảm giác đánh ổn định.">
+        <img src="image/BongBan/BongBan/z3885255279758_d1c30b74ad8b8bac953b7202949f6a88-500x500.gif">
+        <h4>Double Fish V40+ 3 Stars (CHENGDU World)</h4>
+         <h3>200.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product spbc" onclick="showInfo(this)"
+data-name="Bảng Chiến Thuật Bóng Rổ - Sa Bàn Chiến Thuật"
+data-price="350.000 VND"
+data-info="Công cụ hỗ trợ huấn luyện và xây dựng chiến thuật bóng rổ hiệu quả. Thiết kế mô phỏng sân đấu trực quan, giúp HLV và cầu thủ dễ dàng trình bày đội hình, chiến thuật tấn công và phòng thủ.">
+        <img src="image/BongRo/phukien/bang-chien-thuat-bong-ro-coaching-board_7c0e0618eb904a75a2a4e711bb936e93_master.jpg">
+        <h4>Bảng Chiến Thuật Bóng Rổ - Sa Bàn Chiến Thuật</h4>
+         <h3>350.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product spm" onclick="showInfo(this)"
+data-name="PEAK Streetball"
+data-price="1.500.000 VND"
+data-size="39 - 45"
+data-info="Giày bóng rổ PEAK Street Runner Low sở hữu thiết kế thể thao hiện đại, trọng lượng nhẹ và đế bám sân tốt. Phù hợp cho luyện tập bóng rổ, vận động hằng ngày và đi chơi. Form giày ôm chân, mang lại cảm giác thoải mái và linh hoạt khi di chuyển.">
+        <img src="image/BongRo/images(giay)/ew22937a-7_9f95e037a9ee45ab95ea08d1ad25f244_medium.jpg">
+        <h4>PEAK Streetball</h4>
+         <h3>1.500.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product all" onclick="showInfo(this)"
+data-name="Vợt Pickleball Selkirk AMPED Control"
+data-price="3.000.000 VND"
+data-info="Selkirk AMPED Control là mẫu vợt được thiết kế dành cho người chơi ưu tiên sự chính xác và khả năng điều bóng. Cây vợt mang lại cảm giác đánh ổn định, giúp người chơi thực hiện các pha bóng kỹ thuật với độ tự tin cao.">
+        <img src="image/Pickleball/vot/vot-pickleball-selkirk-amped-control-invikta-midweight-red-0.jpg">
+        <h4>Vợt Pickleball Selkirk AMPED Control</h4>
+         <h3>3.000.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product all" onclick="showInfo(this)"
+data-name="Giày Bóng Rổ Nam PEAK TAICHI Tracer"
+data-price="995.000 VND"
+data-size="39 - 45"
+data-info="Giày PEAK Taichi Tracer sử dụng công nghệ đệm Taichi hiện đại, mang lại cảm giác êm ái và hỗ trợ tốt khi thi đấu.">
+        <img src="image/BongRo/images(giay)/4_02458aaf71754a989ba4d6ac27b03cd1_medium.jpg">
+        <h4>Giày Bóng Rổ Nam PEAK TAICHI Tracer</h4>
+         <h3>995.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product all" onclick="showInfo(this)"
+data-name="Vợt Cầu Lông Apacs Z-Ziggler Chính Hãng"
+data-price="1.100.000 VND"
+data-info="Vợt thiên công nổi tiếng của Apacs, thân cứng vừa, trợ lực tốt.">
+        <img src="image/CauLong/vot/z_cc05b44ffcbf472a95ca38f8b7c75680_grande.jpg">
+        <h4>Vợt Cầu Lông Apacs Z-Ziggler Chính Hãng</h4>
+         <h3>1.100.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product all" onclick="showInfo(this)"
+data-name="Dầu nóng xoa bóp Starbalm 50ml"
+data-price="155.000 VND"
+data-info="Dầu nóng xoa bóp - Starbalm Massage Oil chiết xuất từ thảo mộc thiên nhiên với độ nóng nhẹ, giúp làm ấm và thư giãn các cơ bắp trước và sau khi vận động, làm giảm đau nhức các vùng cổ, vai, gáy, tay, bắp chân, lưng,... Dầu nóng xoa bóp Starbalm còn giúp khôi phục nhanh cảm giác mệt mỏi, các chấn thương do tập thể thao hoặc lao động nặng. Sản phẩm được sử dụng trước và sau khi vận động, giúp làm các mạch máu giãn nở, tăng tốc độ lưu thông máu, nhờ đó giúp bạn khôi phục nhanh các mệt mỏi, chấn thương gây ra từ các bài tập thể thao.">
+        <img src="image/BongDa/Phukien/69c20f308e86414fb3b2e4e9f6ee6e66_c9447ff7273042a292c34aa3356c8b35_1024x1024.jpg">
+        <h4>Dầu nóng xoa bóp Starbalm 50ml</h4>
+         <h3>155.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product all" onclick="showInfo(this)"
+data-name="Giày Cầu Lông Hundred Razor Chính Hãng"
+data-price="700.000 VND"
+data-size="39 - 45"
+data-info="Giày chuyên cầu lông với đế chống trượt và hỗ trợ chuyển động ngang.">
+        <img src="image/CauLong/giay/4_9fe24064075c410f8eb6644735ca8f0f_grande.png">
+        <h4> Giày Cầu Lông Hundred Razor Chính Hãng</h4>
+         <h3>700.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product all" onclick="showInfo(this)"
+data-name="Giày Cầu Lông Hundred Phenom Chính Hãng"
+data-price="2.500.000 VND"
+data-size="39 - 45"
+data-info="Giày cầu lông thiết kế thể thao, hỗ trợ ổn định và giảm chấn.">
+        <img src="image/CauLong/giay/2_efa33003a604415b8c4188050bcd7e0d_grande.png">
+        <h4>Giày Cầu Lông Hundred Phenom Chính Hãng</h4>
+         <h3>2.500.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product spbc" onclick="showInfo(this)"
+data-name="Ống Cầu Lông Nhựa Lining AN01 (6 In 1 ) Trắng"
+data-price="150.000 VND"
+data-info="Cầu lông nhựa của Li-Ning, độ bền cao, thích hợp tập luyện.">
+        <img src="image/CauLong/cau/lining.JPG">
+        <h4>Ống Cầu Lông Nhựa Lining AN01 (6 In 1 ) Trắng</h4>
+         <h3>150.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product spm" onclick="showInfo(this)"
+data-name="VỢT PICKLEBALL GEARBOX"
+data-price="7.399.000 VND"
+data-info="Gearbox Pro là dòng vợt pickleball cao cấp được phát triển dành cho những người chơi mong muốn hiệu suất tối đa trên sân đấu. Thiết kế hiện đại kết hợp công nghệ vật liệu tiên tiến giúp tăng độ ổn định, độ chính xác và cảm giác bóng trong từng cú đánh.">
+        <img src="image/Pickleball/vot/vot-pickleball-gearbox-gx2-power-hybrid-16mm-chinh-hang_0.jpg">
+        <h4>VỢT PICKLEBALL GEARBOX</h4>
+         <h3>7.399.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product all" onclick="showInfo(this)"
+data-name="cầu lông Yonex AEROSENSA"
+data-price="250.000 VND"
+data-info="Dòng cầu lông lông vũ nổi tiếng của Yonex, độ bền và quỹ đạo ổn định.">
+        <img src="image/CauLong/cau/quacaulong2.JPG">
+        <h4>cầu lông Yonex AEROSENSA</h4>
+         <h3>250.000 VND</h3>
+       <a href="../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+</div>
+<div class="info" id="infoBox">
+
+        <h2>Thông tin sản phẩm</h2>
+
+        <img id="img">
+
+        <p><b>Tên:</b> <span id="name"></span></p>
+
+        <p><b>Giá:</b> <span id="price"></span></p>
+        
+         <p><b>size:</b> <span id="size"></span></p>
+
+        <p><b>Mô tả:</b> <span id="desc"></span></p>
+
+</div>
+
+</div>
+
+</div>
+<div class="khunglienhe">
+<div class="lienhe">
+<div class="logo-footer">
+        <h1>Sport<span>DatDo</span></h1>
+    </div>
+
+    <div class="thongtinlienhe">
+
+        <div class="cot">
+            <h2>LIÊN HỆ</h2>
+            <p>📍 Địa chỉ: Xã Đất Đỏ,Tỉnh Bà Rịa-Vũng Tàu</p>
+            <p>📞 Hotline: 0908 689 838</p>
+            <p>📧 Email: sportdatdo@gmail.com</p>
+        </div>
+
+        <div class="cot">
+            <h2>HỖ TRỢ KHÁCH HÀNG</h2>
+            <p>✔ Chính sách bảo hành</p>
+            <p>✔ Đổi trả trong 7 ngày</p>
+            <p>✔ Giao hàng toàn quốc</p>
+        </div>
+
+        <div class="cot">
+            <h2>THEO DÕI CHÚNG TÔI</h2>
+            <p>🌐 Facebook: SportDatDo</p>
+            <p>🎥 TikTok: @sportdatdo</p>
+            <p>📸 Instagram: sportdatdo</p>
+        </div>
+
+    </div>
+
+    <hr class="kefooter"/>
+
+    <div class="banquyen">
+        © 2026 SportDatDo - All Rights Reserved
+    </div>
+
+</div>
+</div>
+</div>
+</body>
+</html>
