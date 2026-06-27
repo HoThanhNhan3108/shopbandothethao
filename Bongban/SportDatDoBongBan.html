@@ -1,0 +1,338 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+</head>
+<link href="styles/BongBan.css" type="text/css" rel="stylesheet" />
+<script src="scripts/BongBan.js"></script>
+<body>
+<div class="khungchinh">
+<div class="gioithieu">
+<div class="chu">
+<h1>Sport<span class="chu2">DatDo</span></h1>
+</div>
+<div class="menu-btn" onclick="toggleMenu()">
+    &#9776;
+</div>
+<div class="menu" id="menu">
+<div class="menu-logo">
+        Sport<span>DatDo</span>
+    </div>
+     <a href="../../Trangchinh/trangchu.html">Trang chủ</a>
+    <a href="../bongda/SportDatDoBongDa.html">Bóng đá</a>
+    <a href="../Bongro/SportDatDoBongRo.html">Bóng rổ</a>
+    <a href="../tennis/SuportDatDoTennis.html">Tennis</a>
+     <a href="SportDatDoBongBan.html">Bóng bàn</a>
+      <a href="../pickleball/SportDatDoPickleball.html">Pickleball</a>
+       <a href="../caulong/SportDatDoCauLong.html">Cầu lông</a>
+       </div>
+       <div class="overlay" id="overlay" onclick="toggleMenu()"></div>
+       <div class="menungang">
+       <ul>
+       <li><a href="../../Trangchinh/trangchu.html">Trang chủ</a></li>
+       <li><a href="../bongda/SportDatDoBongDa.html">Bóng đá</a></li>
+       <li><a href="../Bongro/SportDatDoBongRo.html">Bóng rổ</a></li>
+       <li><a href="../tennis/SuportDatDoTennis.html">Tennis</a></li>
+       <li><a href="SportDatDoBongBan.html">Bóng bàn</a></li>
+       <li><a href="../pickleball/SportDatDoPickleball.html">Pickleball</a></li>
+       <li><a href="../caulong/SportDatDoCauLong.html">Cầu lông</a></li>
+       </ul>
+       </ul>
+  </div>
+</div>
+<div class="khungsanpham">
+<div class="menusp">
+
+    <button onclick="filterProducts('all')">
+        TẤT CẢ
+    </button>
+     <button onclick="filterProducts('vot')">
+        VỢT BÓNG BÀN
+    </button>
+<button onclick="filterProducts('bong')">
+    BÓNG BÀN
+</button>
+</div>
+
+<div class="container">
+
+<div class="products" id="products">
+	<div class="product bong" onclick="showInfo(this)"
+data-name="BÓNG BUTTERFLY 3 STAR R40+ LONDON"
+data-price="120.000 VND"
+data-info="Phiên bản đặc biệt Butterfly London 2026 với chất lượng đạt chuẩn quốc tế. Bóng có độ tròn cao, độ nảy đều và cảm giác đánh tốt.">
+        <img src="images/BongBan/BongBanLONDON.JPG">
+        <h4>BÓNG BUTTERFLY 3 STAR R40+ LONDON</h4>
+         <h3>120.000 VND</h3>
+      <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+     <div class="product vot" onclick="showInfo(this)"
+data-name="Vợt Bóng Bàn 729 Very 4 Sao"
+data-price="420.000 VND"
+data-info="Vợt bóng bàn 729 Very 4 Sao phù hợp cho người mới chơi và người chơi phong trào. Vợt có độ bám bóng tốt, kiểm soát ổn định và hỗ trợ các kỹ thuật tấn công cơ bản.">
+        <img src="images/VotBongBan/4sao.jpg">
+        <h4>Vợt Bóng Bàn 729 Very 4 Sao</h4>
+         <h3>420.000 VND</h3>
+       <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product vot" onclick="showInfo(this)"
+data-name="JOOLA Zhou Qihao Hyper ARY-c 90"
+data-price="5.000.000 VND"
+data-info="Cốt vợt cao cấp của JOOLA với cấu trúc Arylate Carbon giúp tăng tốc độ và độ ổn định. Thích hợp cho lối chơi tấn công mạnh và topspin hiện đại.">
+        <img src="images/VotBongBan/2Q-500x500.jpg">
+        <h4>JOOLA Zhou Qihao Hyper ARY-c 90</h4>
+         <h3>5.000.000 VND</h3>
+       <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product bong" onclick="showInfo(this)"
+data-name="BÓNG BUTTERFLY 3 STAR R40+ (3 QUẢ)"
+data-price="110.000 VND"
+data-info="Bóng Butterfly 3 Star R40+ đạt tiêu chuẩn thi đấu, độ nảy ổn định và độ bền cao. Phù hợp cho tập luyện và thi đấu chuyên nghiệp.">
+        <img src="images/BongBan/balls_r40__01_2-500x500.png">
+        <h4>BÓNG BUTTERFLY 3 STAR R40+ (3 QUẢ)</h4>
+         <h3>110.000 VND</h3>
+       <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product bong" onclick="showInfo(this)"
+data-name="Bóng DHS DJ40+ WTT"
+data-price="170.000 VND"
+data-info="Bóng DHS DJ40+ WTT sử dụng trong nhiều giải đấu quốc tế. Độ bền cao, quỹ đạo ổn định và cảm giác bóng chuẩn thi đấu.">
+        <img src="images/BongBan/dhs-dj40-wtt-500x500.jpg">
+        <h4>Bóng DHS DJ40+ WTT</h4>
+         <h3>170.000 VND</h3>
+       <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product vot" onclick="showInfo(this)"
+data-name="VICTAS LIAM PITCHFORD"
+data-price="4.100.000 VND"
+data-info="Cốt vợt mang phong cách của Liam Pitchford, hỗ trợ tốc độ cao và độ xoáy mạnh. Phù hợp cho người chơi tấn công hiện đại.">
+        <img src="images/VotBongBan/139499550_108568381198512_1690614304785966453_n-500x500.jpg">
+        <h4>VICTAS LIAM PITCHFORD</h4>
+         <h3>4.100.000 VND</h3>
+       <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product vot" onclick="showInfo(this)"
+data-name="DHS DM SP500"
+data-price="1.400.000 VND"
+data-info="Cốt vợt DHS DM SP500 có độ kiểm soát tốt và tốc độ ổn định. Phù hợp cho người chơi phong trào nâng cao.">
+        <img src="images/VotBongBan/dhs-sp500-500x500.jpg">
+        <h4>DHS DM SP500</h4>
+         <h3>1.400.000 VND</h3>
+       <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product bong" onclick="showInfo(this)"
+data-name="Bóng Joola PRIME"
+data-price="150.000 VND"
+data-info="Bóng JOOLA PRIME đạt chuẩn 3 sao với chất liệu ABS chất lượng cao. Độ nảy ổn định, phù hợp luyện tập và thi đấu.">
+        <img src="images/BongBan/bong-joola-prime-500x500.jpg">
+        <h4>Bóng Joola PRIME</h4>
+         <h3>150.000 VND</h3>
+       <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product bong" onclick="showInfo(this)"
+data-name="BÓNG NITTAKU 3 STAR 40+ PREMIUM CLEAN"
+data-price="130.000 VND"
+data-info="Bóng Nittaku Premium Clean nổi tiếng với độ tròn hoàn hảo và cảm giác bóng cực tốt. Thường được sử dụng trong các giải đấu chuyên nghiệp.">
+        <img src="images/BongBan/BONG-PREMIUM-CLEAN-500x500.jpg">
+        <h4>BÓNG NITTAKU 3 STAR 40+ PREMIUM CLEAN</h4>
+         <h3>130.000 VND</h3>
+       <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product bong" onclick="showInfo(this)"
+data-name="Bóng Stiga Ball Cup 40+ Orange 12-pack"
+data-price="250.000 VND"
+data-info="Bộ 12 bóng tập luyện của STIGA với màu cam nổi bật, độ bền cao và khả năng kiểm soát tốt trong quá trình luyện tập.">
+        <img src="images/BongBan/BongBan12.JPG">
+        <h4>Bóng Stiga Ball Cup 40+ Orange 12-pack</h4>
+         <h3>250.000 VND</h3>
+       <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product vot" onclick="showInfo(this)"
+data-name="Carbonado Golden 45 - 80th anniversary"
+data-price="5.700.000 VND"
+data-info="Phiên bản kỷ niệm cao cấp của STIGA với công nghệ Carbonado 45. Cung cấp tốc độ, độ chính xác và cảm giác bóng vượt trội.">
+        <img src="images/VotBongBan/Carbonado-Golden-45---80th-anniversary-(3)-500x500.jpg">
+        <h4>Carbonado Golden 45 - 80th anniversary</h4>
+         <h3>5.700.000 VND</h3>
+       <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product vot" onclick="showInfo(this)"
+data-name="DHS PG 12"
+data-price="850.000 VND"
+data-info="Cốt vợt DHS PG12 thiên về kiểm soát và độ xoáy. Thích hợp cho người chơi thích lối đánh cân bằng giữa công và thủ.">
+        <img src="images/VotBongBan/dhs-pg-12-500x500.jpg">
+        <h4>DHS PG 12</h4>
+         <h3>850.000 VND</h3>
+       <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product bong" onclick="showInfo(this)"
+data-name="Bóng tập 3W ABS 40+ (2 sao)"
+data-price="450.000 VND"
+data-info="Bóng tập ABS 2 sao chất lượng ổn định, phù hợp cho câu lạc bộ và luyện tập hằng ngày với độ bền cao.">
+        <img src="images/BongBan/40840066_2166860076717814_5158676852629307392_n-500x500.jpg">
+        <h4>Bóng tập 3W ABS 40+ (2 sao)</h4>
+         <h3>450.000 VND</h3>
+       <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product bong" onclick="showInfo(this)"
+data-name="Bóng tập Sanwei ABS Club Pro"
+data-price="550.000 VND"
+data-info="Bóng tập Sanwei ABS Club Pro có độ bền tốt, độ nảy ổn định và phù hợp cho tập luyện số lượng lớn.">
+        <img src="images/BongBan/sanwei-abs-club-pro-500x500.jpg">
+        <h4>Bóng tập Sanwei ABS Club Pro</h4>
+         <h3>550.000 VND</h3>
+       <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product vot" onclick="showInfo(this)"
+data-name="Nexy Dexter"
+data-price="1.500.000 VND"
+data-info="Cốt vợt Nexy Dexter có thiết kế đẹp mắt, kiểm soát bóng tốt và hỗ trợ các kỹ thuật topspin hiện đại.">
+        <img src="images/VotBongBan/dexter-500x500.jpg">
+        <h4>Nexy Dexter</h4>
+         <h3>1.500.000 VND</h3>
+       <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product vot" onclick="showInfo(this)"
+data-name="Yasaka MARK CARBON"
+data-price="1.100.000 VND"
+data-info="Cốt vợt Yasaka Mark Carbon kết hợp giữa tốc độ và độ kiểm soát, phù hợp cho lối chơi tấn công toàn diện.">
+        <img src="images/VotBongBan/yasaka-markcarbon-500x500.png">
+        <h4>Yasaka MARK CARBON</h4>
+         <h3>1.100.000 VND</h3>
+       <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product vot" onclick="showInfo(this)"
+data-name="STIGA CYBERSHAPE CARBO"
+data-price="5.500.000 VND"
+data-info="Cốt vợt STIGA Cybershape Carbon với thiết kế độc đáo giúp mở rộng điểm ngọt và tăng hiệu suất thi đấu.">
+        <img src="images/VotBongBan/stiga-luc-giac-4-500x500.jpg">
+        <h4>STIGA CYBERSHAPE CARBO</h4>
+         <h3>5.500.000 VND</h3>
+       <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product bong" onclick="showInfo(this)"
+data-name="Bóng bàn Star"
+data-price="190.000 VND"
+data-info="Bóng bàn Star chất lượng ổn định, phù hợp cho luyện tập và thi đấu phong trào với độ bền cao.">
+        <img src="images/BongBan/bongban1star.JPG">
+        <h4>Bóng bàn Star</h4>
+         <h3>190.000 VND</h3>
+       <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product vot" onclick="showInfo(this)"
+data-name="Stiga Rosewood NCT VII Pro"
+data-price="3.300.000 VND"
+data-info="Cốt vợt cao cấp của STIGA với công nghệ NCT cho cảm giác bóng tốt, tốc độ cao và độ xoáy mạnh.">
+        <img src="images/VotBongBan/Stiga-Rosewood-NCT-VII-New-500x500.jpg">
+        <h4>Stiga Rosewood NCT VII Pro</h4>
+         <h3>3.300.000 VND</h3>
+       <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product vot" onclick="showInfo(this)"
+data-name="STIGA CYBERSHAPE"
+data-price="2.900.000 VND"
+data-info="STIGA Cybershape là cốt vợt bóng bàn cao cấp với thiết kế lục giác độc quyền giúp mở rộng điểm ngọt và tăng độ chính xác khi đánh bóng. Vợt sử dụng công nghệ CCF Carbon mang lại tốc độ cao, cảm giác bóng tốt và khả năng kiểm soát ổn định. Phù hợp cho người chơi tấn công hiện đại, thích topspin và phản công nhanh.">
+        <img src="images/VotBongBan/SSCYW-stiga-cybershape-wood-2-500x500.jpg">
+        <h4>STIGA CYBERSHAPE</h4>
+         <h3>2.900.000 VND</h3>
+       <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product vot" onclick="showInfo(this)"
+data-name="HINOKI SPEED 90"
+data-price="6.500.000 VND"
+data-info="Cốt vợt Hinoki Speed 90 sử dụng gỗ Hinoki cao cấp, mang lại cảm giác bóng mềm mại cùng tốc độ cực cao cho lối chơi tấn công.">
+        <img src="images/VotBongBan/speed90-500x500.gif">
+        <h4>HINOKI SPEED 90</h4>
+         <h3>6.500.000 VND</h3>
+       <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product bong" onclick="showInfo(this)"
+data-name="Bóng Xiom 40+ ABS Bravo (Hộp 6 quả"
+data-price="150.000 VND"
+data-info="Bóng Xiom Bravo ABS đạt chuẩn 40+, cho độ nảy đều và cảm giác bóng ổn định trong luyện tập và thi đấu.">
+        <img src="images/BongBan/bravo6-500x500.png">
+        <h4>Bóng Xiom 40+ ABS Bravo (Hộp 6 quả</h4>
+         <h3>150.000 VND</h3>
+       <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product bong" onclick="showInfo(this)"
+data-name="Bóng Xiom 40+ 3 Sao ABS Sensa (Hộp 6 quả)"
+data-price="130.000 VND"
+data-info="Bóng Xiom Sensa 3 sao có độ chính xác cao, phù hợp cho người chơi cần cảm giác bóng tốt và ổn định.">
+        <img src="images/BongBan/Qua-bong-ban-thi-dau-Xiom-Sensa-40-1-500x500.jpg">
+        <h4>Bóng Xiom 40+ 3 Sao ABS Sensa (Hộp 6 quả)</h4>
+         <h3>130.000 VND</h3>
+       <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product bong" onclick="showInfo(this)"
+data-name=" Double Fish V40+ 3 Stars (CHENGDU World)"
+data-price="200.000 VND"
+data-info="Bộ bóng Double Fish V40+ 3 sao đạt tiêu chuẩn thi đấu, độ bền cao và cảm giác đánh ổn định.">
+        <img src="images/BongBan/z3885255279758_d1c30b74ad8b8bac953b7202949f6a88-500x500.gif">
+        <h4> Double Fish V40+ 3 Stars (CHENGDU World)</h4>
+         <h3>200.000 VND</h3>
+       <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+</div>
+<div class="info" id="infoBox">
+
+        <h2>Thông tin sản phẩm</h2>
+
+        <img id="img">
+
+        <p><b>Tên:</b> <span id="name"></span></p>
+
+        <p><b>Giá:</b> <span id="price"></span></p>
+        
+         <p><b>size:</b> <span id="size"></span></p>
+
+        <p><b>Mô tả:</b> <span id="desc"></span></p>
+
+</div>
+
+</div>
+
+</div>
+<div class="khunglienhe">
+<div class="lienhe">
+<div class="logo-footer">
+        <h1>Sport<span>DatDo</span></h1>
+    </div>
+
+    <div class="thongtinlienhe">
+
+        <div class="cot">
+            <h2>LIÊN HỆ</h2>
+            <p>📍 Địa chỉ: Xã Đất Đỏ,Tỉnh Bà Rịa-Vũng Tàu</p>
+            <p>📞 Hotline: 0908 689 838</p>
+            <p>📧 Email: sportdatdo@gmail.com</p>
+        </div>
+
+        <div class="cot">
+            <h2>HỖ TRỢ KHÁCH HÀNG</h2>
+            <p>✔ Chính sách bảo hành</p>
+            <p>✔ Đổi trả trong 7 ngày</p>
+            <p>✔ Giao hàng toàn quốc</p>
+        </div>
+
+        <div class="cot">
+            <h2>THEO DÕI CHÚNG TÔI</h2>
+            <p>🌐 Facebook: SportDatDo</p>
+            <p>🎥 TikTok: @sportdatdo</p>
+            <p>📸 Instagram: sportdatdo</p>
+        </div>
+
+    </div>
+
+    <hr class="kefooter"/>
+
+    <div class="banquyen">
+        © 2026 SportDatDo - All Rights Reserved
+    </div>
+
+</div>
+</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,566 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Untitled Document</title>
+	<link href="styles/css.css" type="text/css" rel="stylesheet">
+    <script src="scripts/taitrang.js"></script>
+</head>	
+<body>
+<div class="khungchinh">
+<div class="gioithieu">
+<div class="chu">
+<h1>Sport<span class="chu2">DatDo</span></h1>
+</div>
+<div class="menu-btn" onclick="toggleMenu()">
+    &#9776;
+</div>
+<div class="menu" id="menu">
+<div class="menu-logo">
+        Sport<span>DatDo</span>
+    </div>
+    <a href="../../Trangchinh/trangchu.html">Trang chủ</a>
+    <a href="SportDatDoBongDa.html">Bóng đá</a>
+    <a href="../Bongro/SportDatDoBongRo.html">Bóng rổ</a>
+    <a href="../tennis/SuportDatDoTennis.html">Tennis</a>
+     <a href="../Bongban/SportDatDoBongBan.html">Bóng bàn</a>
+      <a href="../pickleball/SportDatDoPickleball.html">Pickleball</a>
+       <a href="../caulong/SportDatDoCauLong.html">Cầu lông</a>
+       </div>
+       <div class="overlay" id="overlay" onclick="toggleMenu()"></div>
+       <div class="menungang">
+       <ul>
+       <li><a href="../../Trangchinh/trangchu.html">Trang chủ</a></li>
+       <li><a href="SportDatDoBongDa.html">Bóng đá</a></li>
+       <li><a href="../Bongro/SportDatDoBongRo.html">Bóng rổ</a></li>
+       <li><a href="../tennis/SuportDatDoTennis.html">Tennis</a></li>
+       <li><a href="../Bongban/SportDatDoBongBan.html">Bóng bàn</a></li>
+       <li><a href="../pickleball/SportDatDoPickleball.html">Pickleball</a></li>
+       <li><a href="../caulong/SportDatDoCauLong.html">Cầu lông</a></li>
+       </ul>
+       </div>
+</div>
+<div class="khungsanpham">
+<div class="menusp">
+
+    <button onclick="filterProducts('all')">
+        TẤT CẢ
+    </button>
+   <div class="dropdown">
+
+    <button class="dropbtn" onclick="toggleDropdown()">
+        GIÀY ĐÁ BANH
+    </button>
+
+    <div class="dropdown-content" id="submenu">
+
+        <a href="#" onclick="filterProducts('tunhien')">
+            GIÀY CỎ TỰ NHIÊN
+        </a>
+
+        <a href="#" onclick="filterProducts('nhantao')">
+            GIÀY CỎ NHÂN TẠO
+        </a>
+
+    </div>
+
+</div>
+
+<button onclick="filterProducts('bong')">
+    BÓNG
+</button>
+
+<button onclick="filterProducts('phukien')">
+    PHỤ KIỆN KHÁC
+</button>
+</div>
+
+<div class="container">
+
+<div class="products" id="products">
+     <div class="product nhantao" onclick="showInfo(this)"
+data-name="GIÀY ĐÁ BÓNG CỎ NHÂN TẠO NIKE AIR ZOOM MERCURIAL VAPOR 16 ACADEMY TF"
+data-price="2.250.000 VND"
+data-size="39 - 45"
+data-info="Giày sân cỏ nhân tạo với công nghệ Air Zoom hiện đại, hỗ trợ tăng tốc và bám sân tốt. Thiết kế ôm chân, phù hợp cho cầu thủ tốc độ.
+">
+        <img src="image/Giaynhantao/anh_sp_add-091-01-01-04-07173-w3-2_50237842a8b64040873e952d4b6aabc8_large.jpg">
+        <h4>GIÀY ĐÁ BÓNG CỎ NHÂN TẠO NIKE AIR ZOOM MERCURIAL VAPOR 16 ACADEMY TF</h4>
+         <h3>2.250.000 VND</h3>
+        <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product nhantao" onclick="showInfo(this)"
+data-name="Giày đá bóng cỏ nhân tạo Zocker Winner Energy Gen II"
+data-price="699.000 VND"
+data-size="39 - 45"
+data-info="Lấy cảm hứng từ bầu không khí sôi động hướng tới World Cup 2026, Zocker Winner Energy Gen II được tạo ra dành cho những cầu thủ luôn thi đấu với tinh thần chiến thắng. Không chỉ dừng lại ở một đôi giày bóng đá thông thường, phiên bản thế hệ mới này là người bạn đồng hành tin cậy, giúp người chơi phong trào tự tin bùng nổ và máu lửa hơn trong từng pha bóng.">
+        <img src="image/Giaynhantao/avatar__2_of_5__4ee9afb48a3c4fe89119a129a6bf89cd_large.jpg">
+        <h4>Giày đá bóng cỏ nhân tạo Zocker Winner Energy Gen II</h4>
+         <h3>699.000 VND</h3>
+        <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	<div class="product nhantao" onclick="showInfo(this)"
+data-name="Giày đá bóng cỏ nhân tạo Zocker Winner Energy Gen II"
+data-price="699.000 VND"
+data-size="39 - 45"
+data-info="Lấy cảm hứng từ bầu không khí sôi động hướng tới World Cup 2026, Zocker Winner Energy Gen II được tạo ra dành cho những cầu thủ luôn thi đấu với tinh thần chiến thắng. Không chỉ dừng lại ở một đôi giày bóng đá thông thường, phiên bản thế hệ mới này là người bạn đồng hành tin cậy, giúp người chơi phong trào tự tin bùng nổ và máu lửa hơn trong từng pha bóng.">
+        <img src="image/Giaynhantao/avatar__3_of_5__6be398448f424269ad342f72ddb1254c_large.jpg">
+        <h4>Giày đá bóng cỏ nhân tạo Zocker Winner Energy Gen II</h4>
+         <h3>699.000 VND</h3>
+        <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	 <div class="product nhantao" onclick="showInfo(this)"
+data-name="GIÀY ĐÁ BÓNG CỎ NHÂN TẠO KAMITO ARTISTA PRO TF"
+data-price="2.650.000 VND"
+data-size="39 - 45"
+data-info="Kamito Artista Pro TF có thiết kế nhẹ, đệm êm và đế TF chống trượt tốt. Phù hợp thi đấu sân cỏ nhân tạo.
+">
+        <img src="image/Giaynhantao/anh_sp_add_we04-03-9_-2-2_31f7bb36c7774f1e9f0c83b009bacc12_large.jpg">
+        <h4>GIÀY ĐÁ BÓNG CỎ NHÂN TẠO KAMITO ARTISTA PRO TF</h4>
+         <h3>2.650.000 VND</h3>
+        <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+
+	 <div class="product nhantao" onclick="showInfo(this)"
+data-name="GIÀY ĐÁ BÓNG CỎ NHÂN TẠO ADIDAS F50 MESSI LEAGUE TF"
+data-price="2.990.000 VND"
+data-size="39 - 45"
+data-info="Phiên bản Messi với thiết kế nổi bật, hỗ trợ tăng tốc và rê bóng linh hoạt trên sân cỏ nhân tạo.
+">
+        <img src="image/Giaynhantao/anh_sp_add_web_3-1701-01-04783-2_d65c1c6dfd3f427f8430420e59d1be8e_large.jpg">
+        <h4>GIÀY ĐÁ BÓNG CỎ NHÂN TẠO ADIDAS F50 MESSI LEAGUE TF</h4>
+         <h3>2.990.000 VND</h3>
+        <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+    <div class="product nhantao" onclick="showInfo(this)"
+data-name="GIÀY ĐÁ BÓNG CỎ NHÂN TẠO ADIDAS F50 PRO TF ICE COLD PRECISION VINICISR JR"
+data-price="2.850.000 VND"
+data-size="39 - 45"
+data-info="Giày Adidas F50 Pro TF có form ôm chân, trọng lượng nhẹ và độ bám sân cao, phù hợp lối chơi tốc độ.
+">
+        <img src="image/Giaynhantao/anh_sp_add_web_3-1701-01-011783-2_98c0238f080c4f9a97cc3668a8742a14_large.jpg">
+        <h4>GIÀY ĐÁ BÓNG CỎ NHÂN TẠO ADIDAS F50 PRO TF ICE COLD PRECISION VINICISR JR</h4>
+         <h3>2.850.000 VND</h3>
+        <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	 <div class="product nhantao" onclick="showInfo(this)"
+data-name="GIÀY ĐÁ BÓNG CỎ NHÂN TẠO KELME 5.0 TF"
+data-price="1.890.000 VND"
+data-size="39 - 45"
+data-info="Kelme 5.0 TF có độ bền cao, đệm êm và hỗ trợ kiểm soát bóng tốt trên sân cỏ nhân tạo.
+">
+        <img src="image/Giaynhantao/anh_sp_add_web_roseyellow_9521zx1324_a73674b22d44484c85f8f24742ec161f_large.jpg">
+        <h4>GIÀY ĐÁ BÓNG CỎ NHÂN TẠO KELME 5.0 TF</h4>
+         <h3>1.890.000 VND</h3>
+        <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	 <div class="product nhantao" onclick="showInfo(this)"
+data-name="GIÀY ĐÁ BÓNG CỎ NHÂN TẠO MIZUNO MORELIA SALA BETA JAPAN TF BLAZING"
+data-price="4.500.000 VND"
+data-size="39 - 45"
+data-info="Giày Mizuno cao cấp với chất liệu mềm mại, cảm giác bóng chân thật và độ bám sân ổn định.
+">
+        <img src="image/Giaynhantao/anh_sp_add-200426.jpg_95a290c4c31b481486f9558b11bf3075_large.jpg">
+        <h4>GIÀY ĐÁ BÓNG CỎ NHÂN TẠO MIZUNO MORELIA SALA BETA JAPAN TF BLAZING</h4>
+         <h3>4.500.000 VND</h3>
+        <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	 <div class="product nhantao" onclick="showInfo(this)"
+data-name="GIÀY ĐÁ BÓNG CỎ NHÂN TẠO NIKE PHANTOM 6"
+data-price="2.450.000 VND"
+data-size="39 - 45"
+data-info="Nike Phantom hỗ trợ kiểm soát bóng và sút xoáy tốt, phù hợp tiền vệ và tiền đạo kỹ thuật.
+">
+        <img src="image/Giaynhantao/anh_sp_hq2326-603-270426_3bc226313c9e45baad6aa079018386c0_large.jpg">
+<h4>GIÀY ĐÁ BÓNG CỎ NHÂN TẠO NIKE PHANTOM 6 </h4>
+         <h3>2.450.000 VND</h3>
+        <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	  <div class="product nhantao" onclick="showInfo(this)"
+data-name="GIÀY ĐÁ BÓNG CỎ NHÂN TẠO KAMITO ARTISTA KL TF"
+data-price="1.290.000 VND"
+data-size="39 - 45"
+data-info="Kamito Artista KLTF có thiết kế thể thao hiện đại, nhẹ và bám sân tốt cho luyện tập và thi đấu.
+">
+        <img src="image/Giaynhantao/anh_sp_kmtf260113_649719050e8443ce80e427e800c0eeac_master.jpg">
+        <h4>GIÀY ĐÁ BÓNG CỎ NHÂN TẠO KAMITO ARTISTA KL TF</h4>
+         <h3>1.290.000 VND</h3>
+        <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	 <div class="product nhantao" onclick="showInfo(this)"
+data-name="GIÀY ĐÁ BÓNG CỎ NHÂN TẠO MIZUNO MORELIA II PRO AS TF UNITY SKY"
+data-price="2.500.000 VND"
+data-size="39 - 45"
+data-info="Mizuno Morelia II Pro AS nổi bật với độ mềm và cảm giác bóng tốt, hỗ trợ di chuyển linh hoạt.
+">
+        <img src="image/Giaynhantao/p_a181-01-01-0789082-2_40bd79e196114787812ba772c9d2a04f_large.jpg">
+        <h4>GIÀY ĐÁ BÓNG CỎ NHÂN TẠO MIZUNO MORELIA II PRO AS TF UNITY SKY</h4>
+         <h3>2.500.000 VND</h3>
+        <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+	 <div class="product nhantao" onclick="showInfo(this)"
+data-name="GIÀY ĐÁ BÓNG CỎ NHÂN TẠO ADIDAS PREDATOR LEAGUE TF BORN FOR GOALS"
+data-price="1.690.000 VND"
+data-size="39 - 45"
+data-info="Adidas Predator hỗ trợ kiểm soát bóng và tăng độ chính xác trong các pha chuyền và sút bóng.
+">
+        <img src="image/Giaynhantao/anh_sp_add_web_4-02-02-02-02-02-012-02-01-2_cb4528328fa244ff8753e42d4ee232d0_large.jpg">
+<h4>GIÀY ĐÁ BÓNG CỎ NHÂN TẠO ADIDAS PREDATOR LEAGUE TF BORN FOR GOALS</h4>
+         <h3>1.690.000 VND</h3>
+        <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	</div>
+
+  <div class="product tunhien" onclick="showInfo(this)"
+data-name="GIÀY ĐÁ BÓNG CỎ TỰ NHIÊN NIKE AIR ZOOM MERCURIAL VAPOR 16 ACADEMY MG MAX VOLTAGE"
+data-price="2.100.000 VND"
+data-size="39 - 45"
+data-info="Phiên bản FG dành cho sân cỏ tự nhiên với đinh bám chắc, hỗ trợ bứt tốc và đổi hướng nhanh.
+">
+        <img src="image/Giaytunhien/222124j126-2-2_9b599a1207b6449c878d7f1b4f4720a2_large.jpg">
+        <h4>GIÀY ĐÁ BÓNG CỎ TỰ NHIÊN NIKE AIR ZOOM MERCURIAL VAPOR 16 ACADEMY MG MAX VOLTAGE</h4>
+        <h3>2.100.000 VND</h3>
+         <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	  </div>
+
+  <div class="product tunhien" onclick="showInfo(this)"
+data-name="GIÀY ĐÁ BÓNG CỎ TỰ NHIÊN NIKE AIR ZOOM MERCURIAL SUPERFLY 10 ACADEMY MG MAX VOLTAGE"
+data-price="2.300.000 VND"
+data-size="39 - 45"
+data-info="Thiết kế cổ cao hỗ trợ ôm chân tốt, giúp tăng tốc và kiểm soát bóng hiệu quả trên sân cỏ tự nhiên.
+">
+        <img src="image/Giaytunhien/2221241hjk26-2-2_50266cf8101b4461b9cd64dc35506142_large.jpg">
+        <h4>GIÀY ĐÁ BÓNG CỎ TỰ NHIÊN NIKE AIR ZOOM MERCURIAL SUPERFLY 10 ACADEMY MG MAX VOLTAGE </h4>
+        <h3>2.300.000 VND</h3>
+         <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	  </div>
+	  <div class="product tunhien" onclick="showInfo(this)"
+data-name="GIÀY ĐÁ BÓNG CỎ TỰ NHIÊN MIZUNO MORELIA NEO IV PRO FG BLAZING FLAIR"
+data-price="2.800.000 VND"
+data-size="39 - 45"
+data-info="Giày Mizuno Morelia Neo IV nhẹ, mềm và hỗ trợ cảm giác bóng cực tốt cho cầu thủ kỹ thuật.
+">
+        <img src="image/Giaytunhien/anh_sp_a181-1_2301-01-0-2-2_685de7af80c249aabee45f402add21de_large.jpg">
+        <h4>GIÀY ĐÁ BÓNG CỎ TỰ NHIÊN MIZUNO MORELIA NEO IV PRO FG BLAZING FLAIR</h4>
+        <h3>2.800.000 VND</h3>
+         <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	  </div>
+	  <div class="product tunhien" onclick="showInfo(this)"
+data-name="GIÀY ĐÁ BÓNG CỎ TỰ NHIÊN MIZUNO MORELIA NEO IV PRO FG BLAZING FLAIR"
+data-price="2.250.000 VND"
+data-size="39 - 45"
+data-info="Phiên bản Morelia Neo IV với đế FG bám sân tốt, hỗ trợ tăng tốc và xử lý bóng linh hoạt.
+">
+        <img src="image/Giaytunhien/anh_sp_add_web_1-01-02-02-_2-2-2-2_3e4939d7306744d78811f350981dea04_large.jpg">
+        <h4>GIÀY ĐÁ BÓNG CỎ TỰ NHIÊN MIZUNO MORELIA NEO IV PRO FG BLAZING FLAIR</h4>
+        <h3>2.250.000 VND</h3>
+         <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	  </div>
+	 <div class="product tunhien" onclick="showInfo(this)"
+data-name="GIÀY ĐÁ BÓNG CỎ TỰ NHIÊN MIZUNO ALPHA III MADE IN JAPAN FG"
+data-price="4.850.000 VND"
+data-size="39 - 45"
+data-info="Mizuno Alpha III Elite là dòng giày cao cấp với trọng lượng nhẹ, tốc độ cao và khả năng phản hồi tốt.
+">
+        <img src="image/Giaytunhien/anh_sp_add_web_4-02-02-01-01-01-01-01-02-02-02-02-02-02-001-01-2_a5f3e0416a524794b996c47156b09953_large.jpg">
+        <h4>GIÀY ĐÁ BÓNG CỎ TỰ NHIÊN MIZUNO ALPHA III MADE IN JAPAN FG</h4>
+        <h3>4.850.000 VND</h3>
+         <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	  </div>
+	  <div class="product tunhien" onclick="showInfo(this)"
+data-name="GIÀY ĐÁ BÓNG CỎ TỰ NHIÊN NIKE AIR ZOOM MERCURIAL VAPOR 16 ACADEMY MG UNITED"
+data-price="2.250.000 VND"
+data-size="39 - 45"
+data-info="Dòng Elite cao cấp của Nike với công nghệ Air Zoom hỗ trợ bứt tốc và kiểm soát bóng tối ưu.
+">
+        <img src="image/Giaytunhien/anh_sp_io8443-661-200426_b02e17575b67405d95bdfc687ee484f4_large.jpg">
+        <h4>GIÀY ĐÁ BÓNG CỎ TỰ NHIÊN NIKE AIR ZOOM MERCURIAL VAPOR 16 ACADEMY MG UNITED</h4>
+        <h3>2.250.000 VND</h3>
+         <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	  </div>
+	   <div class="product tunhien" onclick="showInfo(this)"
+data-name="GIÀY ĐÁ BÓNG CỎ TỰ NHIÊN NIKE TIEMPO MAESTRO ACADEMY MG UNITED"
+data-price="2.650.000 VND"
+data-size="39 - 45"
+data-info="Nike Tiempo Maestro có chất liệu mềm mại, cảm giác bóng tốt và độ ổn định cao khi thi đấu.
+">
+        <img src="image/Giaytunhien/anh_sp_io8461-201-270426_25574c8111e1499bb540bb4417084527_large.jpg">
+        <h4>GIÀY ĐÁ BÓNG CỎ TỰ NHIÊN NIKE TIEMPO MAESTRO ACADEMY MG UNITED</h4>
+        <h3>2.650.000 VND</h3>
+         <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	  </div>
+	   <div class="product tunhien" onclick="showInfo(this)"
+data-name="GIÀY ĐÁ BÓNG CỎ TỰ NHIÊN NIKE AIR ZOOM MERCURIAL VAPOR 16"
+data-price="2.150.000 VND"
+data-size="39 - 45"
+data-info="Giày Nike Mercurial Vapor 16 FG phù hợp cầu thủ tốc độ với thiết kế nhẹ và độ bám sân cao.
+">
+        <img src="image/Giaytunhien/anh_sp-02-02-02-02-02-02-02-01-01-02-02-02-2-2_3a3a4feb47c4435fa7c056954b19fa1f_large.jpg">
+        <h4>GIÀY ĐÁ BÓNG CỎ TỰ NHIÊN NIKE AIR ZOOM MERCURIAL VAPOR 16</h4>
+        <h3>2.150.000 VND</h3>
+         <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	  </div>
+		  <div class="product tunhien" onclick="showInfo(this)"
+data-name="GIÀY ĐÁ BÓNG CỎ TỰ NHIÊN ADIDAS PREDATOR ELITE FOLD"
+data-price="2.350.000 VND"
+data-size="39-45"
+data-info="Adidas Predator Elite FG hỗ trợ kiểm soát bóng, chuyền bóng chính xác và sút mạnh.
+">
+        <img src="image/Giaytunhien/anh_sp_add_web_3-11-04-03-2_ea3e21b4dfc247f09fa808b9342376d0_large.jpg">
+        <h4>GIÀY ĐÁ BÓNG CỎ TỰ NHIÊN ADIDAS PREDATOR ELITE FOLD</h4>
+        <h3>2.350.000 VND</h3>
+         <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	  </div>
+	<div class="product tunhien" onclick="showInfo(this)"
+data-name="Giày đá bóng cỏ tự nhiên Mizuno Monarcida Neo III PRO FG"
+data-price="2.800.000 VND"
+data-size="39-45"
+data-info="Nằm trong phân khúc cao cấp, Mizuno Monarcida Neo III Pro FG là sự lựa chọn tối ưu cho những cầu thủ tìm kiếm một đôi giày hiệu suất cao với mức giá hợp lý,Sản phẩm thừa hưởng nhiều nền tảng công nghệ cốt lõi từ dòng Morelia Neo IV cao cấp, mang lại sự linh hoạt vượt trội, khả năng khóa chân chắc chắn và trọng lượng siêu nhẹ ấn tượng.">
+        <img src="image/Giaytunhien/anh_sp_p1ga262200_f7a1fe2c0e98472da8a37d4bf8785fc8_large.jpg">
+        <h4>Giày đá bóng cỏ tự nhiên Mizuno Monarcida Neo III PRO FG</h4>
+        <h3>2.800.000 VND</h3>
+         <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	  </div>
+	<div class="product tunhien" onclick="showInfo(this)"
+data-name="Giày đá bóng cỏ tự nhiên Mizuno Monarcida Neo III Select FG Prism White"
+data-price="1.500.000 VND"
+data-size="39-45"
+data-info="Mizuno vừa tạo nên một cơn sốt thực sự với bộ sưu tập ‘Prism White Pack’, mang đến diện mạo táo bạo và tràn đầy năng lượng cho hành trình hướng tới World Cup 2026. Đúng như tên gọi, thiết kế này gây ấn tượng mạnh bởi sự kết hợp tinh tế giữa gam màu trắng tinh khôi cùng những điểm nhấn sắc sảo của sắc Cam Lava Orange và Vàng Evening Primrose, tạo nên một tổng thể đầy cuốn hút và mới mẻ.">
+        <img src="image/Giaytunhien/anh_sp_p1ga262554_0ff2a36b35984f24b4f2823c5c09d7ef_large.jpg">
+        <h4>Giày đá bóng cỏ tự nhiên Mizuno Monarcida Neo III Select FG Prism White</h4>
+        <h3>1.500.000 VND</h3>
+         <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	  </div>
+		  <div class="product tunhien" onclick="showInfo(this)"
+data-name="GIÀY ĐÁ BÓNG CỎ TỰ NHIÊN MIZUNO ALPHA III ELITE FG UNITY SKY"
+data-price="2.190.000 VND"
+data-size="39 - 45"
+data-info="Giày Mizuno Alpha III Elite FG có thiết kế khí động học, nhẹ và bám sân tốt cho thi đấu chuyên nghiệp.
+">
+        <img src="image/Giaytunhien/anh_sp_a1888-01-01-01-01-2-2_62bba0959b0642ac901afdd940576adb_large.jpg">
+        <h4>GIÀY ĐÁ BÓNG CỎ TỰ NHIÊN MIZUNO ALPHA III ELITE FG UNITY SKY</h4>
+        <h3>2.190.000 VND</h3>
+         <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+	  </div>
+   <div class="product bong" onclick="showInfo(this)"
+data-name="QUẢ BÓNG ĐÁ ZOCKER SỐ 5"
+data-price="850.000 VND"
+data-size="5"
+data-info="Bóng đá Zocker Empire đạt chuẩn thi đấu.
+">
+        <img src="image/Bong/0019700_qua-bong-da-zocker-so-5-empire-zk5-en205.jpeg">
+        <h4>QUẢ BÓNG ĐÁ ZOCKER SỐ 5</h4>
+		<h3>850.000 VND </h3>
+		 <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+    </div>
+
+	 <div class="product bong" onclick="showInfo(this)"
+data-name="QUẢ BÓNG ĐÁ ZOCKER SIZE 5"
+data-price="350.000 VND"
+data-size="5"
+data-info="Bóng đá Zocker phù hợp luyện tập và thi đấu.
+">
+        <img src="image/Bong/0023074_qua-bong-da-zocker-size-5-denver-zk5-d2305.jpeg">
+        <h4>QUẢ BÓNG ĐÁ ZOCKER SIZE 5</h4>
+		<h3>350.000 VND </h3>
+		 <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+    </div>
+	 <div class="product bong" onclick="showInfo(this)"
+data-name="QUẢ BÓNG ĐÁ ZOCKER SỐ 4"
+data-price="450.000 VND"
+data-size="4"
+data-info="Bóng đá Zocker Protech size 4.
+">
+        <img src="image/Bong/0019704_qua-bong-da-zocker-so-4-procter-zk4-p204.jpeg">
+        <h4>QUẢ BÓNG ĐÁ ZOCKER SỐ 4</h4>
+		<h3>450.000 VND </h3>
+		 <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+    </div>
+	 <div class="product bong" onclick="showInfo(this)"
+data-name="QUẢ BÓNG ĐÁ ĐỘNG LỰC FIFA QUALITY PRO UHV 2.07 LEGEND"
+data-price="1.750.000 VND"
+data-size="5"
+data-info="Bóng đạt chuẩn FIFA Quality Pro.
+">
+        <img src="image/Bong/0025096_qua-bong-da-dong-luc-fifa-quality-pro-uhv-207-legend.jpeg">
+        <h4>QUẢ BÓNG ĐÁ ĐỘNG LỰC FIFA QUALITY PRO UHV 2.07 LEGEND</h4>
+		<h3>1.750.000 VND </h3>
+		 <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+    </div>
+	 <div class="product bong" onclick="showInfo(this)"
+data-name="BÓNG ĐỘNG LỰC UHV 2.05 SỐ 5 - CHUẨN FIFA QUALITY"
+data-price="980.000 VND"
+data-size="5"
+data-info="Bóng Động Lực UHV 2.05 có độ bền cao.
+">
+        <img src="image/Bong/0016258_bong-dong-luc-uhv-205-so-5-chuan-fifa-quality.jpeg">
+        <h4>BÓNG ĐỘNG LỰC UHV 2.05 SỐ 5 - CHUẨN FIFA QUALITY</h4>
+		<h3>980.000 VND </h3>
+		 <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+    </div>
+	 <div class="product bong" onclick="showInfo(this)"
+data-name="Quả bóng đá Nike Football Academy T90 "
+data-price="1.000.000 VND"
+data-size="5"
+data-info="Huyền thoại Total90 đã chính thức trở lại. Phiên bản hồi sinh từ những năm đầu thập niên 2000 này là sự kết hợp hoàn hảo giữa những đường nét di sản của dòng Total90 và công nghệ OmniSculpt hiện đại. Sản phẩm được thiết kế để mang lại quỹ đạo bay chuẩn xác hơn và cảm giác bóng chân thực trong từng pha chạm.">
+        <img src="image/Bong/anh_sp_add_web_ball-05_c452958442a1480680e2331cd67c0527_1024x1024.png">
+        <h4>Quả bóng đá Nike Football Academy T90 </h4>
+		<h3>1.000.000 VND </h3>
+		 <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+    </div>
+	 <div class="product bong" onclick="showInfo(this)"
+data-name="Quả bóng đá adidas Football Champions League"
+data-price="3.980.000 VND"
+data-size="5"
+data-info="Chào đón giai đoạn knock-out UEFA Champions League 2025/26 , adidas giới thiệu mẫu bóng thi đấu chính thức với phối màu độc bản chưa từng có trong lịch sử giải đấu. Lấy cảm hứng từ vẻ đẹp huyền bí và quyền lực của Budapest (thủ đô Hungary) - nơi diễn ra trận Chung kết C1 mùa giải 2025/26, trái bóng nổi bật với tông màu tím chủ đạo, kết hợp hài hòa cùng các họa tiết hồng và vàng neon đầy năng động.">
+        <img src="image/Bong/dsc001231231125_56a75cd7b75c4d6eaa61c731f25dfeed_1024x1024.jpg">
+        <h4>Quả bóng đá adidas Football Champions League</h4>
+		<h3>3.980.000 VND </h3>
+		 <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+    </div>
+	 <div class="product bong" onclick="showInfo(this)"
+data-name="Quả bóng đá adidas Football Pro Club World Cup"
+data-price="3.800.000 VND"
+data-size="5"
+data-info="Bước vào thế giới sôi động của văn hoá thể thao Hoa Kỳ với quả bóng thi đấu chính thức của FIFA Club World Cup 2025™. Nổi bật, tự hào và đầy tính biểu tượng, quả bóng chuyên nghiệp này lấy cảm hứng từ những lá cờ uốn lượn và được bao bọc bởi các ngôi sao và sọc kẻ. Với thiết kế mang lại hiệu năng cao nhất, quả bóng thi đấu chuyên nghiệp này được thiết kế để sống trọn với đấu trường của các câu lạc bộ bóng đá lớn nhất thế giới.">
+        <img src="image/Bong/1738857177_8a19ecf1a80b92ce1119ae9327f54a4f_b6394ee98f474226a60345a78d929458_1024x1024.jpg">
+        <h4>Quả bóng đá adidas Football Pro Club World Cup</h4>
+		<h3>3.800.000 VND </h3>
+		 <a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+    </div>
+    <div class="product phukien" onclick="showInfo(this)"
+data-name="Băng Keo Cao Su Non Cuốn Cổ Chân, Băng Tay, Đầu Gối"
+data-price="20.000 VND"
+data-info="Băng keo thể thao hỗ trợ bảo vệ cơ.
+">
+        <img src="image/Phukien/bangquancochan.JPG">
+        <h4>Băng Keo Cao Su Non Cuốn Cổ Chân, Băng Tay, Đầu Gối</h4>
+		<h3>20.000 VND</h3>
+		<a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+    </div>
+	<div class="product phukien" onclick="showInfo(this)"
+data-name="Găng tay thủ môn Wika"
+data-price="239.000 VND"
+data-info="Găng tay thủ môn chống trơn trượt, độ bám tốt và bảo vệ tay hiệu quả.">
+        <img src="image/Phukien/gangtaythumon.JPG">
+        <h4>Găng tay thủ môn Wika</h4>
+		<h3>239.000 VND</h3>
+		<a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+    </div>
+	<div class="product phukien" onclick="showInfo(this)"
+data-name="bọc ống đồng NMS TRICKS"
+data-price="159.000 VND"
+data-info="Bảo vệ tốt cho ống đồng của bạn.">
+        <img src="image/Phukien/remove-bg.ai_1735781008586_cb1e10e1d63e44c69c5a2dbfe8d675af_1024x1024.jpg">
+        <h4>bọc ống đồng NMS TRICKS</h4>
+		<h3>159.000 VND</h3>
+		<a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+    </div>
+	<div class="product phukien" onclick="showInfo(this)"
+data-name="Dầu nóng xoa bóp Starbalm 50ml"
+data-price="155.000 VND"
+data-info="Dầu nóng xoa bóp - Starbalm Massage Oil chiết xuất từ thảo mộc thiên nhiên với độ nóng nhẹ, giúp làm ấm và thư giãn các cơ bắp trước và sau khi vận động, làm giảm đau nhức các vùng cổ, vai, gáy, tay, bắp chân, lưng,...  Dầu nóng xoa bóp Starbalm còn giúp khôi phục nhanh cảm giác mệt mỏi, các chấn thương do tập thể thao hoặc lao động nặng. Sản phẩm được sử dụng trước và sau khi vận động, giúp làm các mạch máu giãn nở, tăng tốc độ lưu thông máu, nhờ đó giúp bạn khôi phục nhanh các mệt mỏi, chấn thương gây ra từ các bài tập thể thao.">
+        <img src="image/Phukien/69c20f308e86414fb3b2e4e9f6ee6e66_c9447ff7273042a292c34aa3356c8b35_1024x1024.jpg">
+        <h4>Dầu nóng xoa bóp Starbalm 50ml</h4>
+		<h3>155.000 VND</h3>
+		<a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+    </div>
+	<div class="product phukien" onclick="showInfo(this)"
+data-name="Băng keo cơ thể thao"
+data-price="20.000 VND"
+data-info="Băng keo dành riêng cho thể thao.">
+        <img src="image/Phukien/g-the-thao-1492660905-6890935-234dc22226ea1b031e894df7abd48924-product_c1eacdd34e794e1daa91738c541d89ca_1024x1024.jpg">
+        <h4>Băng keo cơ thể thao</h4>
+		<h3>20.000 VND</h3>
+		<a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+    </div>
+	 <div class="product phukien" onclick="showInfo(this)"
+data-name="Tất vớ thể thao Bulbal Essential"
+data-price="29.000 VND"
+data-info="Tất thể thao co giãn tốt, thấm hút mồ hôi.">
+        <img src="image/Phukien/Vo.JPG">
+        <h4>Tất vớ thể thao Bulbal Essential</h4>
+		<h3>29.000 VND</h3>
+		<a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+    </div>
+	 <div class="product phukien" onclick="showInfo(this)"
+data-name="BÓ GỐI GOODFIT ĐÀN HỒI"
+data-price="115.000 VND"
+data-info="Bó gối GoodFit hỗ trợ bảo vệ đầu gối.">
+        <img src="image/Phukien/20230214_emaRa3zNwR6p1hdh.jpeg">
+           <h4>BÓ GỐI GOODFIT ĐÀN HỒI</h4>
+		<h3>115.000 VND</h3>
+		<a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+    </div>
+	 <div class="product phukien" onclick="showInfo(this)"
+data-name="XỊT LẠNH SIÊU TỐC GIẢM ĐAU LIGPRO 200ML"
+data-price="115.000 VND"
+data-info="Xịt lạnh hỗ trợ giảm đau nhanh chóng.">
+        <img src="image/Phukien/Binhxit.JPG">
+           <h4>XỊT LẠNH SIÊU TỐC GIẢM ĐAU LIGPRO 200ML</h4>
+		<h3>115.000 VND</h3>
+		<a href="../../muahang/muahang.html" class="mua">MUA NGAY</a>
+   </div>
+
+</div>
+
+<div class="info" id="infoBox">
+
+        <h2>Thông tin sản phẩm</h2>
+
+        <img id="img">
+
+        <p><b>Tên:</b> <span id="name"></span></p>
+
+        <p><b>Giá:</b> <span id="price"></span></p>
+        
+         <p><b>size:</b> <span id="size"></span></p>
+
+        <p><b>Mô tả:</b> <span id="desc"></span></p>
+
+</div>
+
+</div>
+
+</div>
+<div class="khunglienhe">
+<div class="lienhe">
+<div class="logo-footer">
+        <h1>Sport<span>DatDo</span></h1>
+    </div>
+
+    <div class="thongtinlienhe">
+
+        <div class="cot">
+            <h2>LIÊN HỆ</h2>
+            <p>📍 Địa chỉ: Xã Đất Đỏ,Tỉnh Bà Rịa-Vũng Tàu</p>
+            <p>📞 Hotline: 0908 689 838</p>
+            <p>📧 Email: sportdatdo@gmail.com</p>
+        </div>
+
+        <div class="cot">
+            <h2>HỖ TRỢ KHÁCH HÀNG</h2>
+            <p>✔ Chính sách bảo hành</p>
+            <p>✔ Đổi trả trong 7 ngày</p>
+            <p>✔ Giao hàng toàn quốc</p>
+        </div>
+
+        <div class="cot">
+            <h2>THEO DÕI CHÚNG TÔI</h2>
+            <p>🌐 Facebook: SportDatDo</p>
+            <p>🎥 TikTok: @sportdatdo</p>
+            <p>📸 Instagram: sportdatdo</p>
+        </div>
+
+    </div>
+
+    <hr class="kefooter"/>
+
+    <div class="banquyen">
+        © 2026 SportDatDo - All Rights Reserved
+    </div>
+
+</div>
+</div>
+</div>
+</body>
+</html>
